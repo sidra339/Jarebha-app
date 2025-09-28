@@ -1,0 +1,7 @@
+{
+  "name": "Jarrebha",
+  "description": "A virtual try-on and AI fashion assistant MVP for the Saudi market. Users can upload photos or use avatars to see how outfits from popular online stores look on them.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
